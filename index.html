@@ -1,644 +1,289 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Nikkhil Upadhhyay - Full Stack / Backend Engineer in Bengaluru working with Java, Spring Boot, Kafka and AI agents (RAG, MCP, Google ADK).">
-    <meta name="author" content="Nikkhil Upadhhyay">
-    <title>Nikkhil Upadhhyay Portfolio</title>
-    <!-- font icons -->
-    <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
-    <!-- Bootstrap + JohnDoe main styles -->
-	<link rel="stylesheet" href="assets/css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nikkhil Upadhhyay | Backend and AI engineer</title>
+<meta name="description" content="Nikkhil Upadhhyay is a software engineer at Avalara in Bengaluru. He builds backend systems in Java and Spring Boot, and AI agents with RAG and MCP.">
+<meta name="author" content="Nikkhil Upadhhyay">
+<meta property="og:title" content="Nikkhil Upadhhyay | Backend and AI engineer">
+<meta property="og:description" content="Backend systems for 10,000+ Shopify merchants, and AI agents that cut support tickets.">
+<meta name="theme-color" content="#0F3D33">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F3D33'/%3E%3Cpath d='M9 23V9l14 14V9' fill='none' stroke='%23FFB627' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Figtree:wght@400..700&display=swap">
+<style>
+:root{--pine:#0F3D33;--deep:#0A2C25;--mint:#C9F2DD;--gold:#FFB627;--paper:#F3F8F5;--ink:#0C241E;--soft:#48635A;--line:#C7D8D0;--display:"Bricolage Grotesque",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 Figtree,sans-serif}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0}
+h1,h2,h3{font-family:var(--display);text-wrap:balance}
+h2{font-size:clamp(2.3rem,5.5vw,4rem);font-weight:750;line-height:1;letter-spacing:-.03em}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.band{padding-block:clamp(72px,10vw,128px)}
+.sub{max-width:56ch;margin-top:18px;color:var(--soft)}
+.dark{background:var(--pine);color:#fff}
+.btn{display:inline-block;border:0;border-radius:10px;padding:13px 22px;background:var(--gold);color:var(--ink);font:650 1rem/1.3 Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#FFC64F}
+.btn.line{background:none;color:#fff;box-shadow:inset 0 0 0 2px #6E9A8B}
+.btn.line:hover{box-shadow:inset 0 0 0 2px #fff}
+.top{position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:68px}
+.top a{text-decoration:none;font-weight:550;font-size:1rem}
+.top nav{display:flex;gap:28px;margin-left:auto}
+.top nav a:hover{text-decoration:underline}
+.top .me{font-family:var(--display);font-weight:750;font-size:1.2rem}
+.hero{padding:clamp(28px,5vw,64px) 0 clamp(64px,8vw,104px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(36px,5vw,72px);align-items:center}
+.photo{width:132px;height:132px;border-radius:50%;background:url("assets/imgs/Professional%20Circular%20Portrait%20of%20Bearded%20Man.png") 33% 42%/109.5% no-repeat;box-shadow:0 0 0 5px var(--gold)}
+h1{margin-top:30px;font-size:clamp(3.1rem,7.2vw,6rem);font-weight:800;line-height:.88;letter-spacing:-.045em;font-stretch:85%}
+.lead{margin-top:26px;font-size:clamp(1.15rem,1.7vw,1.35rem);line-height:1.5;color:#DDEEE6;max-width:36ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.rig{background:var(--deep);border-radius:22px;padding:clamp(18px,2.4vw,30px)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{flex:1 1 auto;border:0;border-radius:10px;padding:11px 14px;background:#164C40;color:#fff;font:600 1rem/1.2 Figtree,sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--mint);color:var(--ink)}
+.rig svg{display:block;width:100%;height:auto;margin-top:16px}
+.rig line{stroke:#3B7565;stroke-width:3}
+.rig line.on{stroke:var(--gold)}
+.node rect{fill:#164C40}
+.node text{fill:#fff;font:650 19px Figtree,sans-serif;text-anchor:middle}
+.node text+text{font-weight:450;font-size:16px;fill:#B5D6C9}
+.node.on rect{fill:var(--mint)}
+.node.on text{fill:var(--ink)}
+.say{min-height:3.2em;margin-top:8px;font-size:1.06rem;line-height:1.5}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-top:14px;padding-top:18px;border-top:1px solid #28594C}
+.foot strong{font:700 1.3rem/1.2 var(--display);color:var(--gold)}
+.ba{margin-top:52px;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:1.1fr 1.6fr .8fr;gap:18px 40px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:1.35rem;line-height:1.2;font-weight:700}
+.row p{color:var(--soft);font-size:1rem;line-height:1.45;margin-top:4px}
+.bars i{display:block;height:16px;border-radius:3px;background:#B9D3C7;width:var(--w)}
+.bars i+i{margin-top:6px;background:var(--gold)}
+.row b{font:800 clamp(1.7rem,3vw,2.5rem)/1 var(--display);letter-spacing:-.03em;text-align:right}
+.key{display:flex;gap:24px;margin-top:28px;font-size:1rem}
+.key span::before{content:"";display:inline-block;width:26px;height:12px;border-radius:3px;margin-right:9px;background:#B9D3C7}
+.key span+span::before{background:var(--gold)}
+.mint{background:var(--mint)}
+.job{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:20px 56px;padding-top:44px;margin-top:44px;border-top:2px solid var(--ink)}
+.job h3{font-size:2rem;line-height:1.05;font-weight:750;letter-spacing:-.02em}
+.job ul{padding-left:1.1em}
+.job li{padding-left:.3em;max-width:62ch}
+.job li+li{margin-top:12px}
+.job li::marker{color:#3B7565}
+details{margin-top:20px}
+summary{cursor:pointer;font-weight:650;text-decoration:underline;text-underline-offset:.2em;width:max-content}
+details ul{margin-top:16px}
+.stack{margin-top:22px;color:#2B5146;font-size:1rem;max-width:66ch}
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 28px;margin-top:52px}
+.work figure{border-radius:16px;overflow:hidden}
+.work svg{display:block;width:100%;height:auto}
+.work .big{grid-column:1/-1;display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.work h3{font-size:1.7rem;font-weight:750;line-height:1.1;margin-top:20px}
+.work .big h3{font-size:clamp(2rem,4vw,3rem);margin:0;letter-spacing:-.03em}
+.work p{margin-top:10px}
+.work .tech{color:var(--soft);font-size:1rem}
+.work a{font-weight:650}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:44px}
+.skills div{padding:20px 0;border-top:1px solid #35675A}
+.skills dt{color:var(--gold);font-weight:650}
+.skills dd{font:600 1.35rem/1.35 var(--display)}
+.more{display:grid;grid-template-columns:1.25fr 1fr;gap:56px clamp(40px,7vw,96px)}
+blockquote{font:650 clamp(1.7rem,3.4vw,2.6rem)/1.15 var(--display);letter-spacing:-.02em}
+figcaption{margin-top:20px;color:var(--soft)}
+.facts h3{font-size:1.35rem}
+.facts p{color:var(--soft)}
+.facts h3:not(:first-child){margin-top:28px}
+.talk .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(40px,6vw,80px)}
+.mail{display:inline-block;margin-top:26px;font:650 clamp(1.15rem,2.3vw,1.6rem)/1.2 var(--display);overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:10px 26px;padding:0;margin-top:26px;list-style:none;font-weight:600}
+form{display:grid;gap:16px}
+label{font-weight:600}
+input,textarea{display:block;width:100%;margin-top:6px;padding:12px 14px;border:2px solid #3B7565;border-radius:10px;background:var(--deep);color:#fff;font:400 1rem/1.5 Figtree,sans-serif}
+form .btn{justify-self:start}
+footer{background:var(--pine);color:#B5D6C9;padding:0 0 36px;font-size:1rem}
+@media (max-width:900px){
+.hero .wrap,.job,.more,.talk .wrap,.work .big{grid-template-columns:minmax(0,1fr)}
+.work{grid-template-columns:minmax(0,1fr)}
+.row{grid-template-columns:1fr auto}.row .bars{grid-column:1/-1;grid-row:2}
+}
+@media (max-width:640px){
+body{font-size:17px}.top nav{gap:18px}.top .me{display:none}.top nav{margin:0;width:100%;justify-content:space-between}
+.skills{grid-template-columns:1fr}.photo{width:108px;height:108px}
+.node text{font-size:21px}.node text+text{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-<body data-spy="scroll" data-target=".navbar" data-offset="40" id="home">
-    <!-- <a href="components.html" class="btn btn-primary btn-component" data-spy="affix" data-offset-top="600"><i class="ti-shift-left-alt"></i> Components</a> -->
-    <header class="header">
-        <div class="container">
-            <ul class="social-icons pt-3">
-                <li class="social-item"><a class="social-link text-light" target="_blank" href="https://www.linkedin.com/in/nikkhilupadhhyay/"><i class="ti-linkedin" aria-hidden="true"></i></a></li>
-                <li class="social-item"><a class="social-link text-light" target="_blank" href="https://x.com/nikkhilupadhyay"><i class="ti-twitter" aria-hidden="true"></i></a></li>
-                <li class="social-item"><a class="social-link text-light" target="_blank" href="https://www.instagram.com/nikkhilupadhyay"><i class="ti-instagram" aria-hidden="true"></i></a></li>
-                <li class="social-item"><a class="social-link text-light" target="_blank" href="mailto:nikkhilupadhhyay@gmail.com"><i class="ti-google" aria-hidden="true"></i></a></li>
-                <li class="social-item"><a class="social-link text-light" target="_blank" href="https://github.com/NikkhilUpadhhyay99"><i class="ti-github" aria-hidden="true"></i></a></li>
-            </ul>  
-            <div class="header-content">
-                <h4 class="header-subtitle" >Hello, I am</h4>
-                <h1 class="header-title">Nikkhil Upadhhyay</h1>
-                <h6 class="header-mono" >Full Stack / Backend Engineer | AI Engineering</h6>
-                <a class="btn btn-primary btn-rounded" href="assets/pdf/Nikkhilupadhhyay%20Resume.pdf" download="Nikkhil_Upadhhyay_Resume.pdf"><i class="ti-printer pr-2"></i>Download Resume</a>
-            </div>
-        </div>
-    </header>
-    <nav class="navbar sticky-top navbar-expand-lg navbar-light bg-white" data-spy="affix" data-offset-top="510">
-        <div class="container">
-            <button class="navbar-toggler ml-auto" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse mt-sm-20 navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav mr-auto">
-                    <li class="nav-item">
-                        <a href="#home" class="nav-link">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#about" class="nav-link">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#ai" class="nav-link">AI Work</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#resume" class="nav-link">Resume</a>
-                    </li>
-                </ul>
-                <ul class="navbar-nav brand">
-                    <div class="brand-img" role="img" aria-label="Photo of Nikkhil Upadhhyay" style="height: 170px; background: url(assets/imgs/Professional%20Circular%20Portrait%20of%20Bearded%20Man.png) 33% 42% / 109.5% no-repeat padding-box"></div>
-                    <li class="brand-txt">
-                        <h5 class="brand-title">Nikkhil Upadhhyay</h5>
-                        <div class="brand-subtitle">Software Engineer</div>
-                    </li>
-                </ul>
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item">
-                        <a href="#portfolio" class="nav-link">Portfolio</a>
-                    </li>
-                    <li class="nav-item last-item">
-                        <a href="#contact" class="nav-link">Contact</a>
-                    </li>
-                    <li class="nav-item last-item">
-                        <a href="#contact" class="nav-link"></a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-    <div class="container-fluid">
-        <div id="about" class="row about-section">
-            <div class="col-lg-4 about-card">
-                <h3 class="font-weight-light">Who am I ?</h3>
-                <span class="line mb-5"></span>
-                <h5 class="mb-3">Backend-focused Software Engineer (SDE-2) at Avalara, based in Bengaluru, India.</h5>
-                <p class="mt-20">I have nearly 5 years of experience building backend and full stack systems with Java, Spring Boot, Kafka and Redis. I work on the Shopify-AvaTax integration, and I build AI agents that take on real support work.</p>
-            </div>
-            <div class="col-lg-4 about-card">
-                <h3 class="font-weight-light">Personal Info</h3>
-                <span class="line mb-5"></span>
-                <ul class="mt40 info list-unstyled">
-                    <li><span>Email</span> : nikkhilupadhhyay@gmail.com</li>
-                    <li><span>Location</span> : Bengaluru, India</li>
-                </ul>
-                <ul class="social-icons pt-3">
-                    <li class="social-item"><a class="social-link" target="_blank" href="https://www.linkedin.com/in/nikkhilupadhhyay/"><i class="ti-linkedin" aria-hidden="true"></i></a></li>
-                    <li class="social-item"><a class="social-link" target="_blank" href="https://x.com/nikkhilupadhyay"><i class="ti-twitter" aria-hidden="true"></i></a></li>
-                    <li class="social-item"><a class="social-link" target="_blank" href="mailto:nikkhilupadhhyay@gmail.com"><i class="ti-google" aria-hidden="true"></i></a></li>
-                    <li class="social-item"><a class="social-link" target="_blank" href="https://www.instagram.com/nikkhilupadhyay"><i class="ti-instagram" aria-hidden="true"></i></a></li>
-                    <li class="social-item"><a class="social-link" target="_blank" href="https://github.com/NikkhilUpadhhyay99"><i class="ti-github" aria-hidden="true"></i></a></li>
-                </ul>  
-            </div>
-            <div class="col-lg-4 about-card">
-                <h3 class="font-weight-light">My Expertise</h3>
-                <span class="line mb-5"></span>
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-server icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>Back End Development</h6>
-                        <p class="subtitle">Java, Spring Boot, microservices, Kafka and Redis.</p>
-                        <hr>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-light-bulb icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>AI Engineering</h6>
-                        <p class="subtitle">LLM agents, RAG and MCP tool integrations.</p>
-                        <hr>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-widget icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>Front End Development</h6>
-                        <p class="subtitle">Angular and React interfaces.</p>
-                        <hr>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+<body id="home">
+<header class="top dark"><div class="wrap">
+<a class="me" href="#home">Nikkhil Upadhhyay</a>
+<nav aria-label="Main"><a href="#results">Results</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero dark"><div class="wrap">
+<div>
+<div class="photo" role="img" aria-label="Portrait of Nikkhil Upadhhyay"></div>
+<h1>Nikkhil Upadhhyay</h1>
+<p class="lead">I build backend systems used by 10,000+ Shopify merchants, and AI agents that cut support tickets. Software Engineer II at Avalara, Bengaluru.</p>
+<div class="acts"><a class="btn" href="assets/pdf/Nikkhilupadhhyay%20Resume.pdf" download="Nikkhil_Upadhhyay_Resume.pdf">Download resume</a><a class="btn line" href="#contact">Contact me</a></div>
+</div>
+<div class="rig" role="group" aria-label="Interactive diagrams of systems I built">
+<div class="tabs" id="tabs"></div>
+<svg id="map" viewBox="0 0 560 350" role="img" aria-label="System diagram"></svg>
+<p class="say" id="say" aria-live="polite"></p>
+<div class="foot"><strong id="won"></strong><button class="btn" id="run" type="button">Run it</button></div>
+</div>
+</div></section>
 
-    <!--AI Engineering Section-->
-    <section class="section bg-custom-gray" id="ai">
-        <div class="container">
-            <h2 class="mb-5"><span class="text-danger">AI</span> Engineering</h2>
-            <div class="row">
-                <div class="col-lg-4 mb-4">
-                    <div class="card h-100">
-                        <div class="card-header">
-                            <div class="mt-2">
-                                <h4>AI Support Agent</h4>
-                                <span class="line"></span>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h6 class="title text-danger">Avalara | Bravo Award</h6>
-                            <p>LLM support agent built with Google ADK, RAG and MCP</p>
-                            <p class="subtitle">Retrieves relevant knowledge with RAG and connects to Grafana and Jira through MCP, so support issues can be investigated from one place.</p>
-                            <hr>
-                            <h6 class="title text-danger">Result</h6>
-                            <p>About 40% fewer Salesforce support cases</p>
-                            <p class="subtitle">Measured by comparing customer-issue cases raised before and after the agent.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 mb-4">
-                    <div class="card h-100">
-                        <div class="card-header">
-                            <div class="mt-2">
-                                <h4>What I Work With</h4>
-                                <span class="line"></span>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h6 class="title text-danger">Agents</h6>
-                            <p>Google ADK</p>
-                            <p class="subtitle">Building tool-using LLM agents.</p>
-                            <hr>
-                            <h6 class="title text-danger">Tool integration</h6>
-                            <p>Model Context Protocol (MCP)</p>
-                            <p class="subtitle">Connecting agents to systems such as Grafana and Jira.</p>
-                            <hr>
-                            <h6 class="title text-danger">Grounding</h6>
-                            <p>Retrieval-Augmented Generation (RAG)</p>
-                            <p class="subtitle">Answers based on retrieved knowledge.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 mb-4">
-                    <div class="card h-100">
-                        <div class="card-header">
-                            <div class="mt-2">
-                                <h4>More AI Work</h4>
-                                <span class="line"></span>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h6 class="title text-danger">Personal project</h6>
-                            <p><a href="https://opentochat.vercel.app/" target="_blank" rel="noopener">OpenToChat</a></p>
-                            <p class="subtitle">AI chat platform built on the OpenAI APIs.</p>
-                            <hr>
-                            <h6 class="title text-danger">Daily workflow</h6>
-                            <p>AI-assisted development</p>
-                            <p class="subtitle">Claude Code, Cursor, GitHub Copilot, ChatGPT and Glean.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="band" id="results"><div class="wrap">
+<h2>What changed after I shipped</h2>
+<p class="sub">Six results from Avalara and Kloudspot, each drawn against where it started.</p>
+<div class="key"><span>Before</span><span>After</span></div>
+<div class="ba">
+<div class="row"><div><h3>Customer issue tickets</h3><p>AI support agent, Avalara</p></div><div class="bars"><i style="--w:100%"></i><i style="--w:60%"></i></div><b>~40% fewer</b></div>
+<div class="row"><div><h3>Average database latency</h3><p>Redis caching, Avalara</p></div><div class="bars"><i style="--w:100%"></i><i style="--w:60%"></i></div><b>100 to 60 ms</b></div>
+<div class="row"><div><h3>Manual migration effort</h3><p>Redesigned migration flow, Avalara</p></div><div class="bars"><i style="--w:100%"></i><i style="--w:60%"></i></div><b>40% less</b></div>
+<div class="row"><div><h3>Merchant onboarding efficiency</h3><p>Same migration redesign, Avalara</p></div><div class="bars"><i style="--w:80%"></i><i style="--w:100%"></i></div><b>25% better</b></div>
+<div class="row"><div><h3>Airport queue crowding</h3><p>IoT queue management, Kloudspot</p></div><div class="bars"><i style="--w:100%"></i><i style="--w:70%"></i></div><b>30% less</b></div>
+<div class="row"><div><h3>Codebase size</h3><p>Design patterns and refactoring, Kloudspot</p></div><div class="bars"><i style="--w:100%"></i><i style="--w:85%"></i></div><b>15% smaller</b></div>
+</div>
+</div></section>
 
-    <!--Resume Section-->
-    <section class="section" id="resume">
-        <div class="container">
-            <h2 class="mb-5"><span class="text-danger">My</span> Resume</h2>
-            <div class="row">
-                <div class="col-md-6 col-lg-4">
-                    <div class="card">
-                       <div class="card-header">
-                            <div class="mt-2">
-                                <h4>Experience</h4>
-                                <span class="line"></span>  
-                            </div>
-                        </div>
-                        <div class="card-body">
-			    <h6 class="title text-danger">Aug 2024 - Present</h6>
-                            <P>Software Engineer (SDE-2) @ Avalara</P>
-                            <P class="subtitle">Backend engineer on the Shopify-AvaTax integration.</P>
-                            <ul class="subtitle pl-3">
-                                <li>Cut database latency by about 40% with Redis caching.</li>
-                                <li>Delivered Shopify GraphQL version migrations for 10,000+ merchants.</li>
-                                <li>Upgraded services from Java 11 to Java 21.</li>
-                                <li>Built the AI support agent that won Avalara's Bravo Award.</li>
-                            </ul>
-                            <P class="subtitle">Java, Spring Boot, C#/.NET, Kafka, Redis, GraphQL</P>
-                            <hr>
-                            <h6 class="title text-danger">May 2022 - Jul 2024</h6>
-                            <P>Software Developer @ KloudSpot</P>
-                            <P class="subtitle">Built IoT sensor pipelines and Angular front ends, including an airport queue management system that cut crowding by 30%.</P>
-                            <P class="subtitle">Java, Spring Boot, Angular, MySQL</P>
-                            <hr>
-                            <h6 class="title text-danger">Feb 2022 - May 2022</h6>
-                            <P>Software Developer Intern @ Kloudspot</P>
-                            <P class="subtitle">Software Engineer Intern (Java Full Stack Developer) at Kloudspot | Driving Innovation and Gaining Hands-on Experience in Full Stack Development</P>
-                            <hr>
-                            <h6 class="title text-danger">Nov 2021 - Dec 2021</h6>
-                            <P> Java Development Intern @ The Entrepreneurship Network</P>
-                            <P class="subtitle">Collaborated closely with a talented team of developers, actively participating in the design, development, and testing of Java-based applications.</P>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="card">
-                       <div class="card-header">
-                            <div class="mt-2">
-                                <h4>Education</h4>
-                                <span class="line"></span>  
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h6 class="title text-danger">Aug 2018 - Jun 2022</h6>
-                            <P>B.Tech in Computer Science & Engineering</P>
-                            <P class="subtitle">Dr. A.P.J. Abdul Kalam Technical University, Lucknow | CGPA 8.4</P>
-                            <hr>
-                            <h6 class="title text-danger">Jul 2016 - May 2017</h6>
-                            <P>Senior Secondary School</P>
-                            <P class="subtitle">Board of High School and Intermediate Education Uttar Pradesh.</P>
-                            <hr>
-                            <h6 class="title text-danger">Jul 2014 - May 2015</h6>
-                            <P>Secondary School</P>
-                            <P class="subtitle">Board of High School and Intermediate Education Uttar Pradesh.</P>
-                            <hr>
-                            <h6 class="title text-danger">Problem Solving</h6>
-                            <P>850+ problems solved</P>
-                            <P class="subtitle">On <a href="https://leetcode.com/u/nikhhiilupadhyayy/" target="_blank" rel="noopener">LeetCode</a> and GeeksforGeeks.</P>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <div class="card">
-                       <div class="card-header">
-                            <div class="pull-left">
-                                <h4 class="mt-2">Skills</h4>
-                                <span class="line"></span>  
-                            </div>
-                        </div>
-                        <div class="card-body pb-2">
-                            <h6 class="title text-danger">Languages</h6>
-                            <P>Java, C#, Go, SQL</P>
-<hr>
-                            <h6 class="title text-danger">Backend</h6>
-                            <P>Spring Boot, .NET, Microservices, REST, GraphQL</P>
-<hr>
-                            <h6 class="title text-danger">AI</h6>
-                            <P>Google ADK, MCP, RAG, LLM agents, OpenAI APIs</P>
-<hr>
-                            <h6 class="title text-danger">Messaging and caching</h6>
-                            <P>Kafka, Redis</P>
-<hr>
-                            <h6 class="title text-danger">Databases</h6>
-                            <P>PostgreSQL, MySQL, MongoDB, Elasticsearch</P>
-<hr>
-                            <h6 class="title text-danger">Cloud and DevOps</h6>
-                            <P>AWS, Docker, Kubernetes</P>
-<hr>
-                            <h6 class="title text-danger">Observability</h6>
-                            <P>Grafana, Prometheus</P>
-<hr>
-                            <h6 class="title text-danger">Front end</h6>
-                            <P>Angular, React</P>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="band mint" id="experience"><div class="wrap">
+<h2>Nearly five years of production work</h2>
+<article class="job"><div><h3>Avalara</h3><p>Software Developer II</p><p>Aug 2024 to present</p></div><div>
+<ul>
+<li>Built the AI support agent that won Avalara's Bravo Award. It uses Google ADK, MCP tools for Grafana and Jira, and RAG over internal documentation, so support staff can resolve queries without escalating.</li>
+<li>Moved the Shopify integration across multiple GraphQL API versions ahead of deprecation deadlines, with no service disruption for 10,000+ merchants.</li>
+<li>Delivered a Shopify Admin UI Extension where merchants control line-item taxability, attach exemption certificates and override tax classifications themselves.</li>
+<li>Designed the Follow-On Creation workflow for reclassifying merchant transactions.</li>
+</ul>
+<details><summary>More from Avalara</summary><ul>
+<li>Migrated backend services from Java 11 to Java 21.</li>
+<li>Added Redis caching to high-traffic endpoints.</li>
+<li>Led root cause analysis of production incidents and shipped the reliability fixes.</li>
+<li>Reviewed 50+ pull requests, wrote software design documents and mentored junior engineers.</li>
+</ul></details>
+<p class="stack">Java, Spring Boot, C#, .NET, Kafka, Redis, GraphQL, MongoDB, Docker, Kubernetes, AWS, TypeScript, Angular</p>
+</div></article>
+<article class="job"><div><h3>Kloudspot</h3><p>Software Developer</p><p>May 2022 to Jul 2024</p><p>Intern, Feb to May 2022</p></div><div>
+<ul>
+<li>Owned the backend of an IoT queue management system running at live airports, with real-time sensor processing and failure retries. Passenger engagement rose 10%.</li>
+<li>Designed a sensor pipeline that scales horizontally and takes on a new airport with a config change only.</li>
+<li>Kept test coverage above 85% with JUnit and end-to-end integration tests.</li>
+</ul>
+<details><summary>More from Kloudspot</summary><ul>
+<li>Cut Angular bundle size and load time with lazy loading and change detection fixes.</li>
+<li>Built REST APIs from design to production in an Agile team.</li>
+<li>As an intern, implemented Single Sign-On across internal modules.</li>
+</ul></details>
+<p class="stack">Java, Spring Boot, Microservices, MySQL, JUnit, Grafana, Angular, React, TypeScript</p>
+</div></article>
+</div></section>
 
-    <section class="section bg-dark py-5">
-        <div class="container text-center">
-            <h2 class="text-light mb-5 font-weight-normal">I Am Available For FreeLance</h2>
-            <button class="btn bg-primary w-lg" >Hire me</button>
-        </div>
-    </section>
+<section class="band" id="projects"><div class="wrap">
+<h2>Built from scratch</h2>
+<div class="work">
+<article class="big">
+<figure><svg viewBox="0 0 640 380" aria-hidden="true"><rect width="640" height="380" fill="#0F3D33"/><path d="M190 190H440" stroke="#3B7565" stroke-width="4" stroke-dasharray="4 12"/><path d="M60 90h95l45 45v155H60z" fill="#C9F2DD"/><path d="M155 90v45h45z" fill="#7FBFA3"/><g fill="#0F3D33"><rect x="82" y="160" width="96" height="10"/><rect x="82" y="186" width="96" height="10"/><rect x="82" y="212" width="60" height="10"/></g><g fill="#FFB627"><rect x="228" y="168" width="44" height="44" rx="6"/><rect x="290" y="168" width="44" height="44" rx="6"/><rect x="352" y="168" width="44" height="44" rx="6"/></g><path d="M440 110l70-26 70 26v160l-70 26-70-26z" fill="#C9F2DD"/><path d="M440 110l70 26 70-26M510 136v160" fill="none" stroke="#0F3D33" stroke-width="5"/></svg></figure>
+<div><h3>Kloud Infinity</h3><p>A desktop app for Mac and Windows that keeps files in sync with the cloud. Files upload to S3 in chunks, and failed chunks retry.</p><p class="tech">Java, Spring Boot, MongoDB, AWS S3, OAuth, Angular, Electron</p><p><a href="https://github.com/NikkhilUpadhhyay99/UserStorage" target="_blank" rel="noopener">See my S3 upload service on GitHub</a></p></div>
+</article>
+<article><figure><svg viewBox="0 0 400 250" aria-hidden="true"><rect width="400" height="250" fill="#FFB627"/><path d="M60 50h200a14 14 0 0 1 14 14v46a14 14 0 0 1-14 14H96l-28 24v-24h-8a14 14 0 0 1-14-14V64a14 14 0 0 1 14-14z" fill="#0F3D33"/><path d="M340 136H180a14 14 0 0 0-14 14v36a14 14 0 0 0 14 14h130l28 22v-22h2a14 14 0 0 0 14-14v-36a14 14 0 0 0-14-14z" fill="#fff"/><g fill="#C9F2DD"><circle cx="126" cy="87" r="9"/><circle cx="160" cy="87" r="9"/><circle cx="194" cy="87" r="9"/></g><path d="M190 160h136M190 178h90" stroke="#0F3D33" stroke-width="8"/></svg></figure>
+<h3>OpenToChat</h3><p>An AI chat platform with accounts and sign-in, built on the OpenAI APIs.</p><p class="tech">Java, Spring Boot, MySQL, Angular</p><p><a href="https://opentochat.vercel.app/" target="_blank" rel="noopener">Open the app</a></p></article>
+<article><figure><svg viewBox="0 0 400 250" aria-hidden="true"><rect width="400" height="250" fill="#0A2C25"/><g stroke-width="11" stroke-linecap="round"><path d="M50 58h60M80 134h90M50 210h16" stroke="#FFB627"/><path d="M132 58h96M80 96h120M192 134h110M80 172h70" stroke="#C9F2DD"/><path d="M222 96h70M172 172h44" stroke="#5FA58B"/></g><path d="M322 176l44 25-44 25z" fill="#FFB627"/></svg></figure>
+<h3>CodeSphere</h3><p>A code editor in the browser. Write code, give it input, then compile and run it.</p><p class="tech">React, JavaScript</p><p><a href="https://codessphere.vercel.app" target="_blank" rel="noopener">Open the editor</a> or <a href="https://github.com/NikkhilUpadhhyay99/CodeSphere" target="_blank" rel="noopener">read the code</a></p></article>
+<article><figure><svg viewBox="0 0 400 250" aria-hidden="true"><rect width="400" height="250" fill="#C9F2DD"/><g fill="none" stroke="#0F3D33" stroke-width="10" stroke-linecap="round"><path d="M126 196c-10-24-14-44-14-66a88 88 0 0 1 176 0c0 24-3 44-8 62"/><path d="M160 212c-12-28-18-54-18-80a58 58 0 0 1 116 0c0 30-4 56-12 80"/><path d="M200 218c-18-30-28-58-28-86a28 28 0 0 1 56 0c0 26-3 46-8 64"/><path d="M200 132c0 20 4 36 10 50"/></g></svg></figure>
+<h3>LockedIT</h3><p>A password vault with biometric sign-in and registration, built on WebAuthn.</p><p class="tech">Java, Spring Boot, MySQL, Angular, WebAuthn</p></article>
+</div>
+</div></section>
 
-    <!-- Portfolio Section -->
-    <section class="section bg-custom-gray" id="portfolio">
-        <div class="container">
-            <h1 class="mb-5"><span class="text-danger">My</span> Portfolio</h1>
-            <div class="portfolio">
-                <!-- <div class="filters">
-                    <a href="#" data-filter=".new" class="active">
-                        New
-                    </a>
-                    <a href="#" data-filter=".advertising">
-                        Advertising
-                    </a>
-                    <a href="#" data-filter=".branding">
-                        Branding
-                    </a>
-                    <a href="#" data-filter=".web">
-                        Web
-                    </a>
-                </div> -->
-                <div class="portfolio-container"> 
-                    <!-- <div class="col-md-6 col-lg-4 web new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/web-1.jpg" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/web-1.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">WEB</h6>
-                                    <p class="subtitle">Expedita corporis doloremque velit in totam!</p>
-                                </div>
-                            </div>   
-                        </div>             
-                    </div> -->
-                    <div class="col-md-6 col-lg-4 web new">
-                        <a href="https://codessphere.vercel.app" target="_blank">
-                            <div class="portfolio-item">
-                                <img src="assets/imgs/code-editor-png.webp" class="img-fluid" alt="LockedIT">
-                                <div class="content-holder">
-                                    <div class="text-holder">
-                                        <h6 class="title">CodesSpeare</h6>
-                                        <p class="subtitle">Efficient Coding and Real-Time Collaboration.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-		    <div class="col-md-6 col-lg-4 web new">
-                        <a href="https://github.com/NikhilUpadhyay4/WebAuthn/tree/main/project" target="_blank">
-                            <div class="portfolio-item">
-                                <img src="assets/imgs/biomertric.jpeg" class="img-fluid" alt="LockedIT">
-                                <div class="content-holder">
-                                    <div class="text-holder">
-                                        <h6 class="title">LockedIT</h6>
-                                        <p class="subtitle">Securing Identities with Precision and Efficiency</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-md-6 col-lg-4 web new">
-                        <a href="https://opentochat.vercel.app/" target="_blank">
-                            <div class="portfolio-item">
-                                <img src="assets/imgs/chatbot.jpeg" class="img-fluid" alt="OpenToChat">
-                                <div class="content-holder">
-                                    <div class="text-holder">
-                                        <h6 class="title">OpenToChat</h6>
-                                        <p class="subtitle">Intelligent Chatbot Applications</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-md-6 col-lg-4 web new">
-                        <a href="https://github.com/NikhilUpadhyay4/Kloud-Infinty" target="_blank">
-                            <div class="portfolio-item">
-                                <img src="assets/imgs/cloud-based.png" class="img-fluid" alt="Kloud Infinity">
-                                <div class="content-holder">
-                                    <div class="text-holder">
-                                        <h6 class="title">Kloud Infinity</h6>
-                                        <p class="subtitle">Streamlining Collaboration and Data Management</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    
-                   
-                    <!-- <div class="col-md-6 col-lg-4 advertising new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/advertising-2.jpg" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">                         
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/advertising-2.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">ADVERSTISING</h6>
-                                    <p class="subtitle">Expedita corporis doloremque velit in totam!</p>
-                                </div>
-                            </div>    
-                        </div>              
-                    </div> 
-                    <div class="col-md-6 col-lg-4 web">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/web-4.jpg" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/web-4.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">WEB</h6>
-                                    <p class="subtitle">Expedita corporis doloremque velit in totam!</p>
-                                </div>
-                            </div>
-                        </div>                                                     
-                    </div> -->
+<section class="band dark" id="skills"><div class="wrap">
+<h2>What I work with</h2>
+<dl class="skills">
+<div><dt>Languages</dt><dd>Java 11 and 21, C#, TypeScript, JavaScript</dd></div>
+<div><dt>Backend</dt><dd>Spring Boot, Microservices, REST, GraphQL</dd></div>
+<div><dt>AI engineering</dt><dd>Google ADK, MCP, RAG, LLM integration</dd></div>
+<div><dt>Data and messaging</dt><dd>Kafka, Redis, PostgreSQL, MySQL, MongoDB, Elasticsearch</dd></div>
+<div><dt>Cloud and delivery</dt><dd>AWS, Kubernetes, Docker, CI/CD</dd></div>
+<div><dt>Monitoring and frontend</dt><dd>Grafana, Prometheus, Angular, React</dd></div>
+</dl>
+</div></section>
 
-                    <!-- <div class="col-md-6 col-lg-4 advertising"> 
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/advertising-1.jpg" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">                               
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/advertising-1.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">ADVERSITING</h6>
-                                    <p class="subtitle">Expedita corporis doloremque velit in totam!</p>
-                                </div>
-                            </div>
-                        </div>                                                       
-                    </div> 
-                    <div class="col-md-6 col-lg-4 web new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/web-3.jpg" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">  
-                           <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/web-3.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">WEB</h6>
-                                    <p class="subtitle">Expedita corporis doloremque velit in totam!</p>
-                                </div>
-                            </div>
-                        </div>                                                     
-                    </div> -->
-                    <!-- <div class="col-md-6 col-lg-4 advertising new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/advertising-3.jpg" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">       
-                           <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/advertising-3.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">ADVERSITING</h6>
-                                    <p class="subtitle">Expedita corporis doloremque velit in totam!</p>
-                                </div>
-                            </div>
-                        </div>                                                       
-                    </div> 
-                    <div class="col-md-6 col-lg-4 advertising new"> 
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/advertising-4.jpg" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">            
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/advertising-4.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">ADVERTISING</h6>
-                                    <p class="subtitle">Expedita corporis doloremque velit in totam!</p>
-                                </div>
-                            </div>
-                        </div>
-                                
-                    </div>  -->
-                    <!-- <div class="col-md-6 col-lg-4 branding new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/branding-1.jpg" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">                        
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/branding-1.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">BRANDING</h6>
-                                    <p class="subtitle">Expedita corporis doloremque velit in totam!</p>
-                                </div>
-                            </div> 
-                        </div>
-                    </div> 
-                    <div class="col-md-6 col-lg-4 branding">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/branding-2.jpg" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">  
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/branding-2.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">BRANDING</h6>
-                                    <p class="subtitle">Expedita corporis doloremque velit in totam!</p>
-                                </div>
-                            </div>
-                        </div>                                                     
-                    </div>  -->
-                    <!-- <div class="col-md-6 col-lg-4 branding new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/branding-3.jpg" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">   
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/branding-3.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">BRANDING</h6>
-                                    <p class="subtitle">Expedita corporis doloremque velit in totam!</p>
-                                </div>
-                            </div>
-                        </div>                                                    
-                    </div> 
-                    <div class="col-md-6 col-lg-4 branding">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/branding-4.jpg" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">                      
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/branding-4.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">BRANDING</h6>
-                                    <p class="subtitle">Expedita corporis doloremque velit in totam!</p>
-                                </div>
-                            </div>
-                        </div>                                                      
-                    </div>  -->
-                    <!-- <div class="col-md-6 col-lg-4 branding">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/branding-5.jpg" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">          
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/branding-5.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">BRANDING</h6>
-                                    <p class="subtitle">Expedita corporis doloremque velit in totam!</p>
-                                </div>
-                            </div>
-                        </div>                                                   
-                    </div> -->
-                </div> 
-            </div>  
-        </div>            
-    </section>
-    <!-- End of portfolio section -->
-    <div class="section contact" id="contact" style="background-image: url(assets/imgs/map2.png); background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;">
-        <div id="map" class="map" ></div>
-        <div class="container">
-            <div class="row">
-                <!-- <div class="col-lg-8">
-                    <div class="contact-form-card">
-                        <h4 class="contact-title">Send a message</h4>
-                        <form action="">
-                            <div class="form-group">
-                                <input  class="form-control" type="text" placeholder="Name *" required>
-                            </div>
-                            <div class="form-group">
-                                <input class="form-control" type="email" placeholder="Email *" required>
-                            </div>
-                            <div class="form-group">
-                                <textarea class="form-control" id=" placeholder="Message *" rows="7" required></textarea>
-                            </div>
-                            <div class="form-group ">
-                                <button type="submit" class="form-control btn btn-primary" >Send Message</button>
-                            </div>
-                        </form>
-                    </div>
-                </div> -->
-                <div class="col-lg-8">
-                    <div class="contact-form-card">
-                        <h4 class="contact-title">Send a message</h4>
-                        <form id="contactForm">
-                            <div class="form-group">
-                                <input class="form-control" type="text" name="name" placeholder="Name *" required id ="name">
-                            </div>
-                            <div class="form-group">
-                                <input class="form-control" type="email" name="email" placeholder="Email *" required id="email_id">
-                            </div>
-                            <div class="form-group">
-                                <textarea class="form-control" name="message" placeholder="Message *" rows="7" required id="message"></textarea>
-                            </div>
-                            <div class="form-group">
-                                <button type="submit" class="form-control btn btn-primary">Send Message</button>
-                            </div>
-                        </form>
-                        <div id="responseMessage" style="display:none;"></div>
-                    </div>
-                </div>
-                
-                
-                <div class="col-lg-4">
-                    <div class="contact-info-card">
-                        <h4 class="contact-title">Get in touch</h4>
-                        <div class="row mb-2">
-                            <div class="col-1 pt-1 mr-1">
-                                <i class="ti-map-alt icon-md"></i>
-                            </div>
-                            <div class="col-10">
-                                <h6 class="d-inline">Location :<br> <span class="text-muted">Bengaluru, India</span></h6>
-                            </div>
-                        </div>
-                        <div class="row mb-2">
-                            <div class="col-1 pt-1 mr-1">
-                                <i class="ti-envelope icon-md"></i>
-                            </div>
-                            <div class="col-10">
-                                <h6 class="d-inline">Email :<br> <span class="text-muted">nikkhilupadhhyay@gmail.com</span></h6>
-                            </div>
-                        </div>
-                        <ul class="social-icons pt-4">
-                            <li class="social-item"><a class="social-link text-dark"  target="_blank" href="https://www.linkedin.com/in/nikkhilupadhhyay/"><i class="ti-linkedin" aria-hidden="true"></i></a></li>
-                            <li class="social-item"><a class="social-link text-dark"  target="_blank" href="https://x.com/nikkhilupadhyay"><i class="ti-twitter" aria-hidden="true"></i></a></li>
-                            <li class="social-item"><a class="social-link text-dark"  target="_blank" href="mailto:nikkhilupadhhyay@gmail.com"><i class="ti-google" aria-hidden="true"></i></a></li>
-                            <li class="social-item"><a class="social-link text-dark"  target="_blank" href="https://www.instagram.com/nikkhilupadhyay"><i class="ti-instagram" aria-hidden="true"></i></a></li>
-                            <li class="social-item"><a class="social-link text-dark"  target="_blank" href="https://github.com/NikkhilUpadhhyay99"><i class="ti-github" aria-hidden="true"></i></a></li>
-                        </ul> 
-                    </div>
-                </div>
-            </div>
+<section class="band"><div class="wrap more">
+<figure><blockquote>“Flexible with any technology or any framework and is a quick learner.”</blockquote><figcaption>Devansh Sharma, AI and Software Engineer at Oracle, who worked with me on two projects. From his LinkedIn recommendation.</figcaption></figure>
+<div class="facts">
+<h3>850+ coding problems solved</h3><p>On <a href="https://leetcode.com/u/nikkhilupadhhyay/" target="_blank" rel="noopener">LeetCode</a> and GeeksforGeeks.</p>
+<h3>B.Tech in Computer Science</h3><p>Dr. A.P.J. Abdul Kalam Technical University, Lucknow, 2018 to 2022.</p>
+</div>
+</div></section>
 
-        </div>
-    </div>
-    <footer class="footer py-3">
-        <div class="container">
-            <!-- <p class="small mb-0 text-light">
-                &copy; <script>document.write(new Date().getFullYear())</script> Created With <i class="ti-heart text-danger"></i> By <a href="http://devcrud.com" target="_blank"><span class="text-danger" title="Bootstrap 4 Themes and Dashboards">DevCRUD</span></a> 
-            </p> -->
-        </div>
-    </footer>
-
-	<!-- core  -->
-    <script src="assets/vendors/jquery/jquery-3.4.1.js"></script>
-    <script src="assets/vendors/bootstrap/bootstrap.bundle.js"></script>
-
-    <!-- bootstrap 3 affix -->
-    <script src="assets/vendors/bootstrap/bootstrap.affix.js"></script>
-
-    <!-- Isotope  -->
-    <script src="assets/vendors/isotope/isotope.pkgd.js"></script>
-    
-    <!-- Mail Js -->
-    <script type="text/javascript"
-    src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-    </script>
-
-    <!-- index js -->
-    <script src="assets/js/index.js"></script>
-
-    
-
+<section class="band dark talk" id="contact"><div class="wrap">
+<div><h2>Have a backend or AI problem to talk through?</h2>
+<a class="mail" href="mailto:nikkhilupadhhyay@gmail.com">nikkhilupadhhyay@gmail.com</a>
+<ul class="links"><li><a href="https://www.linkedin.com/in/nikkhilupadhhyay/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/NikkhilUpadhhyay99" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://leetcode.com/u/nikkhilupadhhyay/" target="_blank" rel="noopener">LeetCode</a></li></ul></div>
+<form id="contactForm">
+<label>Your name<input name="name" autocomplete="name" required></label>
+<label>Your email<input name="email" type="email" autocomplete="email" required></label>
+<label>Message<textarea name="message" rows="5" required></textarea></label>
+<button class="btn" type="submit">Send message</button>
+<p id="sent" role="status"></p>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap">Nikkhil Upadhhyay, Bengaluru, India</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+<script>
+const $=id=>document.getElementById(id);
+const systems=[
+{tab:"AI support agent",won:"~40% fewer tickets",
+nodes:{staff:[82,175,"Support staff"],agent:[280,175,"AI agent","Google ADK"],docs:[478,55,"Internal docs","RAG"],graf:[478,175,"Grafana","MCP"],jira:[478,295,"Jira","MCP"]},
+steps:[["staff","agent","A support person asks about a merchant's issue."],["agent","docs","The agent searches internal documentation."],["docs","agent","It brings back the passages that matter."],["agent","graf","It checks live metrics in Grafana."],["graf","agent","The metrics come back."],["agent","jira","It looks for related tickets in Jira."],["jira","agent","The history comes back."],["agent","staff","Support gets one answer, without escalating to engineering."]]},
+{tab:"Redis caching",won:"100 ms down to 60 ms",
+nodes:{req:[82,175,"Request"],svc:[280,175,"Service","Spring Boot"],redis:[478,75,"Redis","cache"],db:[478,275,"Database"]},
+steps:[["req","svc","The first request arrives."],["svc","redis","The service checks Redis. Nothing there yet."],["svc","db","So it reads from the database."],["db","svc","The database answers."],["svc","redis","The result is saved in Redis."],["svc","req","The first response goes out."],["req","svc","The same request comes again."],["svc","redis","This time Redis has it."],["redis","svc","No database trip needed."],["svc","req","Average latency drops from 100 ms to 60 ms."]]},
+{tab:"Airport queues",won:"30% less crowding",
+nodes:{sens:[82,75,"Sensors","IoT"],pipe:[280,175,"Pipeline","ingestion"],conf:[82,275,"New airport","config only"],queue:[478,75,"Queue engine"],ops:[478,275,"Live status"]},
+steps:[["conf","pipe","A new airport joins with a config change, no new code."],["sens","pipe","Sensors stream readings in real time."],["pipe","queue","A reading fails on the way."],["pipe","queue","The pipeline retries, and it goes through."],["queue","ops","The airport sees its queues live, and crowding falls 30%."]]}];
+const NS="http://www.w3.org/2000/svg",calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const el=(n,a,t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t)e.textContent=t;return e};
+let now=0,job=0;
+function draw(i){
+now=i;job++;const s=systems[i],m=$("map");m.replaceChildren();
+[...$("tabs").children].forEach((b,j)=>b.setAttribute("aria-pressed",j===i));
+new Set(s.steps.map(([a,b])=>[a,b].sort().join())).forEach(k=>{const[a,b]=k.split(",").map(n=>s.nodes[n]);m.append(el("line",{x1:a[0],y1:a[1],x2:b[0],y2:b[1],id:"l-"+k}))});
+for(const k in s.nodes){const[x,y,t,d]=s.nodes[k],g=el("g",{class:"node",id:"n-"+k});g.append(el("rect",{x:x-74,y:y-36,width:148,height:72,rx:12}),el("text",{x,y:d?y-3:y+6},t));if(d)g.append(el("text",{x,y:y+20},d));m.append(g)}
+$("won").textContent=s.won;$("say").textContent=s.steps[0][2];$("run").textContent="Run it";
+}
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function run(){
+draw(now);const me=job,s=systems[now],m=$("map");$("run").textContent="Run again";
+const dot=el("circle",{r:11,fill:"#FFB627",stroke:"#0A2C25","stroke-width":4});m.insertBefore(dot,m.querySelector(".node"));
+for(const[a,b,t]of s.steps){
+if(me!==job)return;
+m.querySelectorAll(".on").forEach(e=>e.classList.remove("on"));
+const A=s.nodes[a],B=s.nodes[b];$("say").textContent=t;
+$("n-"+a).classList.add("on");$("l-"+[a,b].sort().join()).classList.add("on");
+const t0=performance.now();
+if(!calm)await new Promise(done=>{const f=n=>{if(me!==job)return done();const p=Math.min((n-t0)/750,1),q=p*p*(3-2*p);dot.setAttribute("cx",A[0]+(B[0]-A[0])*q);dot.setAttribute("cy",A[1]+(B[1]-A[1])*q);p<1?requestAnimationFrame(f):done()};requestAnimationFrame(f)});
+if(me!==job)return;
+$("n-"+a).classList.remove("on");$("n-"+b).classList.add("on");
+await wait(calm?2200:1100);
+}
+if(me===job)dot.remove();
+}
+systems.forEach((s,i)=>{const b=document.createElement("button");b.type="button";b.textContent=s.tab;b.onclick=()=>{now=i;run()};$("tabs").append(b)});
+draw(0);$("run").onclick=run;if(!calm)setTimeout(()=>{if(job===1)run()},900);
+$("contactForm").addEventListener("submit",async e=>{
+e.preventDefault();const f=e.target,b=f.querySelector("button");b.disabled=true;$("sent").textContent="Sending your message.";
+try{emailjs.init({publicKey:"4hsTkEdG1Wh2sYu1t"});await emailjs.send("service_xm51t1h","template_1xpu65b",{from_name:f.name.value,email_id:f.email.value,message:f.message.value});f.reset();$("sent").textContent="Message sent. I'll reply by email."}
+catch{$("sent").textContent="Your message wasn't sent. Email me at nikkhilupadhhyay@gmail.com instead."}
+b.disabled=false;
+});
+</script>
 </body>
 </html>
